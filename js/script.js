@@ -199,7 +199,7 @@ const CONFIG = {
       desc: "K-팝·보컬 큐레이션 쇼츠 계정 \"얌냠\"을 운영하였습니다. \n평균 조회수: 약 3.5천회",
       tools: ["Premiere Pro"],
       link: { label: "유튜브 채널 보기", url: "https://www.youtube.com/@neeeeonyam/shorts" },
-      image: "./images/얌냠 0.png",
+      image: "https://i.ytimg.com/vi/4DGxtApi5vQ/hqdefault.jpg",
       media: [
         { type: "youtube", id: "4DGxtApi5vQ" },
         { type: "youtube", id: "hlP99BiSZ0w" },
