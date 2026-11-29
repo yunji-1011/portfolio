@@ -201,6 +201,11 @@ const CONFIG = {
       link: { label: "유튜브 채널 보기", url: "https://www.youtube.com/@neeeeonyam/shorts" },
       image: "./images/얌냠 0.png",
       media: [
+        { type: "youtube", id: "4DGxtApi5vQ" },
+        { type: "youtube", id: "hlP99BiSZ0w" },
+        { type: "youtube", id: "_UtOp2nGclc" },
+        { type: "youtube", id: "84DkinYwN2w" },
+        { type: "youtube", id: "vrfoepwUEzs" },
         { type: "image", src: "./images/얌냠 0.png" },
         { type: "image", src: "./images/얌냠 1.png" },
         { type: "image", src: "./images/얌냠 2.png" },
