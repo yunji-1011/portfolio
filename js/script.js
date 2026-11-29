@@ -181,6 +181,16 @@ const CONFIG = {
   // image: 이미지 경로 (없으면 자동으로 플레이스홀더가 표시됩니다)
   portfolio: [
     {
+      categories: ["영상 편집"],
+      title: "여진(L∞na) Lyric Video (2026)",
+      company: "MUMW 엔터테인먼트",
+      format: "영상",
+      desc: "MUMW 소속 가수 여진(L∞na)의 Lyric Video를 제작하였습니다.",
+      tools: [],
+      image: "https://i.ytimg.com/vi/gUjVCZmekCk/hqdefault.jpg",
+      media: [{ type: "youtube", id: "gUjVCZmekCk" }],
+    },
+    {
       categories: ["콘텐츠 마케팅"],
       title: "여진(L∞na) 디지털 싱글 발매 기념 프로모션 (2026)",
       company: "MUMW 엔터테인먼트",
