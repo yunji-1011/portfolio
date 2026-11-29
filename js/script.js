@@ -182,6 +182,18 @@ const CONFIG = {
   portfolio: [
     {
       categories: ["콘텐츠 마케팅"],
+      title: "여진(L∞na) 디지털 싱글 발매 기념 프로모션",
+      company: "MUMW 엔터테인먼트",
+      format: "숏폼",
+      desc: "디지털 싱글 【The Present】 발매와 연말 시즌을 연계하여, 아티스트와 팬이 함께 완성하는 참여형 디지털 프로모션을 기획 및 제작하였습니다.",
+      tools: ["Claude", "Github"],
+      link: { label: "프로모션 페이지 보기", url: "https://mumw-official.github.io/yeojin-christmas/" },
+      image: "./images/yeojin-christmas.png",
+      thumbFit: "contain",
+      media: [{ type: "image", src: "./images/yeojin-christmas.png" }],
+    },
+    {
+      categories: ["콘텐츠 마케팅"],
       title: "GIA 인도네시아 타깃 마케팅 (2026)",
       format: "숏폼",
       desc: "MUMW 소속 아티스트 GIA의 \n인도네시아 타깃의 광고 릴스를 기획·제작하였습니다. \n누적 조회수: 약 200만 회 / 랜딩페이지 광고 클릭: 약 7만 회",
