@@ -186,7 +186,7 @@ const CONFIG = {
       company: "MUMW 엔터테인먼트",
       format: "영상",
       desc: "MUMW 소속 가수 여진(L∞na)의 My Christmas(The Carol) Lyric Video를 제작하였습니다.",
-      tools: [],
+      tools: ["Premiere Pro"],
       image: "https://i.ytimg.com/vi/gUjVCZmekCk/hqdefault.jpg",
       media: [{ type: "youtube", id: "gUjVCZmekCk" }],
     },
