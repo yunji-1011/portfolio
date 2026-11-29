@@ -182,7 +182,7 @@ const CONFIG = {
   portfolio: [
     {
       categories: ["콘텐츠 마케팅"],
-      title: "여진(L∞na) 디지털 싱글 발매 기념 프로모션",
+      title: "여진(L∞na) 디지털 싱글 발매 기념 프로모션 (2026)",
       company: "MUMW 엔터테인먼트",
       format: "숏폼",
       desc: "디지털 싱글 【The Present】 발매와 연말 시즌을 연계하여, 아티스트와 팬이 함께 완성하는 참여형 디지털 프로모션을 기획 및 제작하였습니다.",
@@ -198,11 +198,16 @@ const CONFIG = {
       format: "숏폼",
       desc: "MUMW 소속 아티스트 GIA의 \n인도네시아 타깃의 광고 릴스를 기획·제작하였습니다. \n누적 조회수: 약 200만 회 / 랜딩페이지 광고 클릭: 약 7만 회",
       tools: ["Premiere Pro", "Meta Ads Manager"],
-      // 영상이 준비되면 아래 두 줄을 채워주세요. (image: 카드 썸네일 / media: 영상 목록)
-      // 예) image: "https://i.ytimg.com/vi/영상ID/hqdefault.jpg",
-      //     media: [{ type: "youtube", id: "영상ID" }],
-      image: "",
-      media: [],
+      image: "https://i.ytimg.com/vi/xlTHTzQT98E/hqdefault.jpg",
+      media: [
+        { type: "youtube", id: "xlTHTzQT98E" },
+        { type: "youtube", id: "HoJ6mDuV3PY" },
+        { type: "youtube", id: "mmPNF1nc9Jg" },
+        { type: "youtube", id: "TEBIIGWGlAw" },
+        { type: "youtube", id: "pZFf1Dad9PE" },
+        { type: "youtube", id: "mVWbFwog6pA" },
+        { type: "youtube", id: "CcMILvmOQQU" },
+      ],
     },
     {
       categories: ["콘텐츠 마케팅"],
