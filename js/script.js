@@ -25,14 +25,20 @@ const CONFIG = {
     // org, desc, note 는 비워둬도 됩니다.
     experience: [
       {
-        "date": "2026.08 ~ 현재",
-        "title": "MUMW 엔터테인먼트",
-      "note": "마케팅팀"
+        "date": "2024.08 ~ 재직중",
+        "title": "테이크원뮤직"
       },
       {
-        "date": "2026.02 ~ 2026.07",
+        "date": "2026.08 ~ 현재",
+        "prefix": "[파견]",
+        "title": "MUMW",
+        "note": "마케팅팀"
+      },
+      {
+        "date": "2026.01 ~ 2026.07",
+        "prefix": "[파견]",
         "title": "바이탈코어",
-      "note": "마케팅팀"
+        "note": "마케팅팀"
       },
       {
         "date": "2025 · 2026",
@@ -183,7 +189,7 @@ const CONFIG = {
     {
       categories: ["영상 편집"],
       title: "여진(L∞na) Lyric Video (2026)",
-      company: "MUMW 엔터테인먼트",
+      company: "MUMW",
       format: "영상",
       desc: "MUMW 소속 가수 여진(L∞na)의 My Christmas(The Carol) Lyric Video를 제작하였습니다.",
       tools: ["Premiere Pro"],
@@ -193,7 +199,7 @@ const CONFIG = {
     {
       categories: ["콘텐츠 마케팅"],
       title: "여진(L∞na) 디지털 싱글 발매 기념 프로모션 (2026)",
-      company: "MUMW 엔터테인먼트",
+      company: "MUMW",
       format: "숏폼",
       desc: "디지털 싱글 【The Present】 발매와 연말 시즌을 연계하여, 아티스트와 팬이 함께 완성하는 참여형 디지털 프로모션을 기획 및 제작하였습니다.",
       tools: ["Claude", "Github"],
@@ -241,7 +247,7 @@ const CONFIG = {
     {
       categories: ["영상 편집"],
       title: "남규희 모의고사 콘텐츠 (2026)",
-      company: "MUMW 엔터테인먼트",
+      company: "MUMW",
       format: "영상",
       desc: "MUMW 소속 배우 남규희의 \n MUMW 모의고사 남규희 영역 📝 \n콘텐츠 기획, 촬영, 영상 편집, 썸네일 제작을 하였습니다.",
       tools: ["Premiere Pro", "Photoshop"],
@@ -251,7 +257,7 @@ const CONFIG = {
     {
       categories: ["영상 편집"],
       title: "여진(L∞na) Special Video Behind (2026)",
-      company: "MUMW 엔터테인먼트",
+      company: "MUMW",
       format: "영상",
       desc: "MUMW 소속 가수 여진(L∞na)의 \n11/11 Special Video Behind \n촬영 및 영상 편집, 썸네일 제작을 하였습니다.",
       tools: ["Premiere Pro", "Photoshop"],
@@ -261,7 +267,7 @@ const CONFIG = {
     {
       categories: ["영상 편집"],
       title: "여진(L∞na) 모루인형 콘텐츠 (2026)",
-      company: "MUMW 엔터테인먼트",
+      company: "MUMW",
       format: "영상",
       desc: "MUMW 소속 가수 여진(L∞na)의 \n여진이의 행운 가득 거북이 모루인형 만들기🍀🐢 \n영상 편집 및 썸네일 제작을 하였습니다.",
       tools: ["Premiere Pro", "Photoshop"],
@@ -271,7 +277,7 @@ const CONFIG = {
     {
       categories: ["영상 편집"],
       title: "여진(L∞na) MV Behind (2026)",
-      company: "MUMW 엔터테인먼트",
+      company: "MUMW",
       format: "영상",
       desc: "MUMW 소속 가수 여진(L∞na)의 \n'Red Hot Chili Summer' MV Behind \n영상 편집 및 썸네일 제작을 하였습니다.",
       tools: ["Premiere Pro", "Photoshop"],
@@ -281,7 +287,7 @@ const CONFIG = {
     {
       categories: ["영상 편집"],
       title: "김보경(NEON) MV Behind (2026)",
-      company: "MUMW 엔터테인먼트",
+      company: "MUMW",
       format: "영상",
       desc: "MUMW 소속 가수 김보경(NEON)의 \n'별의 요람(Twilight)' MV Behind \n영상 편집 및 썸네일 제작을 하였습니다.",
       tools: ["Premiere Pro", "Photoshop"],
@@ -291,7 +297,7 @@ const CONFIG = {
       {
       categories: ["콘텐츠 마케팅"],
       title: "우리의 BGM 공연 (2026)",
-      company: "MUMW 엔터테인먼트",
+      company: "MUMW",
       format: "숏폼",
       desc: "MUMW 소속 가수 임정희, 김보경(NEON)의 \n합동 콘서트 '우리의 BGM' 공연 실황 숏폼을 제작하였습니다.",
       tools: ["Premiere Pro", "Photoshop", "ChatGPT"],
@@ -306,7 +312,7 @@ const CONFIG = {
  {
       categories: ["콘텐츠 마케팅"],
       title: "우리의 BGM 합주 (2026)",
-      company: "MUMW 엔터테인먼트",
+      company: "MUMW",
       format: "숏폼",
       desc: "MUMW 소속 가수 임정희, 김보경(NEON)의 \n합동 콘서트 '우리의 BGM' 합주 숏폼을 제작하였습니다.",
       tools: ["Premiere Pro", "Photoshop", "ChatGPT"],
@@ -321,7 +327,7 @@ const CONFIG = {
     {
       categories: ["콘텐츠 마케팅", "AI 활용"],
       title: "우리의 BGM 홍보 (2026)",
-      company: "MUMW 엔터테인먼트",
+      company: "MUMW",
       format: "숏폼",
       desc: "MUMW 소속 가수 임정희, 김보경(NEON)의 \n합동 콘서트 '우리의 BGM' 홍보 콘텐츠를 제작하였습니다. \n픽셀아트 이미지는 AI를 활용해 제작하였습니다.",
       tools: ["Premiere Pro", "Photoshop", "ChatGPT"],
@@ -645,7 +651,7 @@ function renderContent() {
       return `
       <li class="has-desc${groups.length ? " has-groups" : ""}">
         <span class="r-date">${escapeHtml(x.date || "")}</span>
-        <span class="r-main"><strong>${hasWorks(x.title) ? `<button type="button" class="r-company" data-company="${escapeHtml(x.title)}">${escapeHtml(x.title)}<span aria-hidden="true">${ARROW_UP_RIGHT}</span></button>` : escapeHtml(x.title || "")}</strong>${x.org ? ` | <span>${escapeHtml(x.org)}</span>` : ""}</span>
+        <span class="r-main">${x.prefix ? `<span class="r-prefix">${escapeHtml(x.prefix)}</span> ` : ""}<strong>${hasWorks(x.title) ? `<button type="button" class="r-company" data-company="${escapeHtml(x.title)}">${escapeHtml(x.title)}<span aria-hidden="true">${ARROW_UP_RIGHT}</span></button>` : escapeHtml(x.title || "")}</strong>${x.org ? ` | <span>${escapeHtml(x.org)}</span>` : ""}</span>
         <span class="r-note">${escapeHtml(x.note || "")}${toggle}</span>
         ${x.desc ? `<span class="r-desc">${escapeHtml(x.desc)}</span>` : ""}
         ${panel}

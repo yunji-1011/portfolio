@@ -229,6 +229,7 @@ button{ font-family:inherit; }
 .exp-list > li .r-main strong{ font-size:clamp(18px,2vw,24px); font-weight:800; letter-spacing:-.02em; }
 .exp-list .r-groups{ grid-column:2 / -1; padding:10px 0 0; }
 
+.r-prefix{ font-size:.7em; font-weight:700; color:var(--muted); letter-spacing:.02em; margin-right:2px; }
 .r-company{
   all:unset; cursor:pointer; box-sizing:border-box; font:inherit; letter-spacing:inherit; color:inherit;
   border-bottom:2px solid var(--accent); transition:background .25s var(--ease);
