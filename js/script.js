@@ -26,19 +26,11 @@ const CONFIG = {
     experience: [
       {
         "date": "2024.08 ~ 재직중",
-        "title": "테이크원뮤직"
-      },
-      {
-        "date": "2026.08 ~ 현재",
-        "prefix": "[파견]",
-        "title": "MUMW",
-        "note": "마케팅팀"
-      },
-      {
-        "date": "2026.01 ~ 2026.07",
-        "prefix": "[파견]",
-        "title": "바이탈코어",
-        "note": "마케팅팀"
+        "title": "테이크원뮤직",
+        "sub": [
+          { "date": "2026.08 ~ 현재", "prefix": "[파견]", "title": "MUMW", "note": "마케팅팀" },
+          { "date": "2026.01 ~ 2026.07", "prefix": "[파견]", "title": "바이탈코어", "note": "마케팅팀" }
+        ]
       },
       {
         "date": "2025 · 2026",
@@ -636,7 +628,13 @@ function renderContent() {
     .map((x, i) => {
       if (x.heading) return `<li class="r-heading"><span>${escapeHtml(x.heading)}</span></li>`;
       const groups = x.groups || [];
-            const toggle = groups.length && !x.inline
+      const company = (t) => (hasWorks(t) ? `<button type="button" class="r-company" data-company="${escapeHtml(t)}">${escapeHtml(t)}<span aria-hidden="true">${ARROW_UP_RIGHT}</span></button>` : escapeHtml(t));
+      const subs = (x.sub || [])
+        .map(
+          (y) => `<li><span class="r-date">${escapeHtml(y.date || "")}</span><span class="r-main">${y.prefix ? `<span class="r-prefix">${escapeHtml(y.prefix)}</span> ` : ""}<strong>${company(y.title || "")}</strong></span><span class="r-note">${escapeHtml(y.note || "")}</span></li>`
+        )
+        .join("");
+      const toggle = groups.length && !x.inline
         ? `<button type="button" class="r-toggle" aria-expanded="false" aria-controls="expPanel${i}" aria-label="${escapeHtml(x.title)} 상세 보기"><span>자세히 보기</span>${CHEV}</button>`
         : "";
       const panel = groups.length
@@ -655,6 +653,7 @@ function renderContent() {
         <span class="r-note">${escapeHtml(x.note || "")}${toggle}</span>
         ${x.desc ? `<span class="r-desc">${escapeHtml(x.desc)}</span>` : ""}
         ${panel}
+        ${subs ? `<ul class="r-sub">${subs}</ul>` : ""}
       </li>`;
     })
     .join("");

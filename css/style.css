@@ -230,6 +230,9 @@ button{ font-family:inherit; }
 .exp-list .r-groups{ grid-column:2 / -1; padding:10px 0 0; }
 
 .r-prefix{ font-size:.7em; font-weight:700; color:var(--muted); letter-spacing:.02em; margin-right:2px; }
+.exp-list .r-sub{ grid-column:1 / -1; margin:14px 0 0; padding:0 0 0 24px; border-left:2px solid var(--accent); display:flex; flex-direction:column; gap:2px; }
+.exp-list .r-sub li{ display:grid; grid-template-columns:176px 1fr auto; gap:6px 24px; align-items:center; padding:10px 0; border:0; font-size:15px; }
+.exp-list .r-sub .r-main strong{ font-size:clamp(16px,1.6vw,19px); font-weight:800; }
 .r-company{
   all:unset; cursor:pointer; box-sizing:border-box; font:inherit; letter-spacing:inherit; color:inherit;
   border-bottom:2px solid var(--accent); transition:background .25s var(--ease);
@@ -856,6 +859,8 @@ body.modal-open{
   .resume-list .r-desc{ grid-column:1; margin-top:0; }
   .r-groups, .exp-list .r-groups{ grid-column:1; }
   .exp-list > li{ grid-template-columns:1fr; padding:20px 0; }
+  .exp-list .r-sub{ padding-left:14px; }
+  .exp-list .r-sub li{ grid-template-columns:1fr; gap:2px; }
   .r-group ul{ grid-template-columns:1fr; }
   .resume-list .r-note{ justify-content:flex-start; }
   .fab-contact{ right:16px; bottom:16px; padding:13px 20px; font-size:13px; }
