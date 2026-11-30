@@ -179,7 +179,7 @@ const CONFIG = {
   // image: 이미지 경로 (없으면 자동으로 플레이스홀더가 표시됩니다)
   portfolio: [
     {
-      categories: ["영상 편집"],
+      categories: ["기획", "영상 편집"],
       title: "여진(L∞na) Lyric Video (2026)",
       company: "MUMW",
       format: "영상",
@@ -189,7 +189,7 @@ const CONFIG = {
       media: [{ type: "youtube", id: "gUjVCZmekCk" }],
     },
     {
-      categories: ["콘텐츠 마케팅"],
+      categories: ["기획", "콘텐츠 마케팅"],
       title: "여진(L∞na) 디지털 싱글 발매 기념 프로모션 (2026)",
       company: "MUMW",
       format: "숏폼",
@@ -237,7 +237,7 @@ const CONFIG = {
       ],
     },
     {
-      categories: ["영상 편집"],
+      categories: ["기획", "촬영", "영상 편집"],
       title: "남규희 모의고사 콘텐츠 (2026)",
       company: "MUMW",
       format: "영상",
@@ -247,7 +247,7 @@ const CONFIG = {
       media: [{ type: "youtube", id: "1ouT1c4csq4" }],
     },
     {
-      categories: ["영상 편집"],
+      categories: ["촬영", "영상 편집"],
       title: "여진(L∞na) Special Video Behind (2026)",
       company: "MUMW",
       format: "영상",
