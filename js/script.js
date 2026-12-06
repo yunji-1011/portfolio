@@ -422,7 +422,7 @@ const CONFIG = {
 
   contact: {
     title: "CONTACT",
-    email: "yoonji5850@naver.com",
+    email: "yoonji5850@gmail.com",
   },
 
   footerText: "© 2026 Lee Yunji",
