@@ -422,7 +422,8 @@ const CONFIG = {
 
   contact: {
     title: "CONTACT",
-    email: "yoonji5850@gmail.com",
+    email: "yoonji5850@gmail.com", // 화면에 보이는 연락처
+    formEmail: "yoonji5850@naver.com", // 문의 폼 내용이 실제로 도착하는 메일
   },
 
   footerText: "© 2026 Lee Yunji",
@@ -1156,7 +1157,7 @@ function initContactForm() {
   const toast = document.getElementById("toast");
   const submitBtn = form.querySelector('button[type="submit"]');
   const submitBtnDefaultText = submitBtn.textContent;
-  const endpoint = `https://formsubmit.co/ajax/${encodeURIComponent(CONFIG.contact.email)}`;
+  const endpoint = `https://formsubmit.co/ajax/${encodeURIComponent(CONFIG.contact.formEmail || CONFIG.contact.email)}`;
 
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
