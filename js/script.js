@@ -1169,7 +1169,9 @@ function initContactForm() {
         headers: { Accept: "application/json" },
         body: new FormData(form),
       });
-      if (!res.ok) throw new Error("request failed");
+      const data = await res.json().catch(() => ({}));
+      // FormSubmit은 메일 주소 활성화 전에도 HTTP 200을 돌려주고 success:"false" 로 알려줍니다
+      if (!res.ok || data.success === false || data.success === "false") throw new Error(data.message || "request failed");
 
       showToast("문의가 접수되었습니다. 빠르게 연락드릴게요!");
       form.reset();
