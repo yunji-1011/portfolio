@@ -469,6 +469,15 @@ function initSkillFilter() {
   let activeSkill = null; // index in CONFIG.skills, or null
   let activeSub = null; // e.g. "숏폼", or null for 전체
   let activeCompany = null; // 이력에서 선택한 회사 이름, 또는 null
+  let returnY = null; // 회사 이름을 눌러 넘어오기 전 스크롤 위치
+  const selectEl = document.getElementById("worksSelect");
+  const backFab = document.getElementById("backFab");
+  CONFIG.skills.forEach((sk, i) => {
+    const o = document.createElement("option");
+    o.value = String(i);
+    o.textContent = sk.title;
+    selectEl.appendChild(o);
+  });
 
   function apply() {
     const skill = activeSkill === null ? null : CONFIG.skills[activeSkill];
@@ -500,6 +509,8 @@ function initSkillFilter() {
         shown++;
       }
     });
+    selectEl.value = activeSkill === null ? "" : String(activeSkill);
+    backFab.hidden = !(activeCompany && returnY !== null);
     skillCards.forEach((c) => c.classList.toggle("is-active", activeSkill !== null && Number(c.dataset.skill) === activeSkill));
     listLabel.textContent = `${skill ? "Projects" : "All projects"} / ${String(shown).padStart(2, "0")}`;
     bar.hidden = !skill && !activeCompany;
@@ -536,6 +547,7 @@ function initSkillFilter() {
       activeSkill = Number(card.dataset.skill);
       activeSub = null;
       activeCompany = null;
+      returnY = null;
       apply();
       scrollToPortfolio();
     };
@@ -555,7 +567,24 @@ function initSkillFilter() {
     apply();
   });
 
+  selectEl.addEventListener("change", () => {
+    activeSkill = selectEl.value === "" ? null : Number(selectEl.value);
+    activeSub = null;
+    activeCompany = null;
+    returnY = null;
+    apply();
+  });
+
+  backFab.addEventListener("click", () => {
+    const y = returnY;
+    activeCompany = null;
+    returnY = null;
+    apply();
+    window.scrollTo({ top: y === null ? 0 : y, behavior: "smooth" });
+  });
+
   window.filterByCompany = (name) => {
+    if (!activeCompany) returnY = window.scrollY;
     activeCompany = name;
     activeSkill = null;
     activeSub = null;
@@ -565,6 +594,7 @@ function initSkillFilter() {
 
   resetBtn.addEventListener("click", () => {
     activeCompany = null;
+    returnY = null;
     activeSkill = null;
     activeSub = null;
     apply();
