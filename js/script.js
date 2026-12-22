@@ -463,16 +463,6 @@ const CONFIG = {
 
   footerText: "© 2026 Lee Yunji",
 };
-
-// 설명에 "[기여도]"가 따로 없는 프로젝트는 개인 기여도 90%로 표시합니다.
-// (카드에는 원래 설명만, 자세히 보기에는 기여도가 함께 나옵니다. 다르게 쓰고 싶으면 그 프로젝트 desc에 [기여도] 문구를 직접 적으세요.)
-const DEFAULT_CONTRIBUTION = 90;
-CONFIG.portfolio.forEach((p) => {
-  if (p.desc && !p.desc.includes("[기여도]")) {
-    if (!p.summary) p.summary = p.desc;
-    p.desc += `\n\n[기여도] 개인 기여도 ${DEFAULT_CONTRIBUTION}%`;
-  }
-});
 /* ===================================================== */
 
 
