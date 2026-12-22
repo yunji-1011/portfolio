@@ -212,6 +212,12 @@ const CONFIG = {
       summary: "배우 백성현의 공식 인스타그램 채널 운영에 참여하여 게시물 캡션 작성 및 콘텐츠 업로드를 담당했습니다.",
       desc: "배우 백성현의 공식 인스타그램 채널 운영에 참여하여 게시물 캡션 작성 및 콘텐츠 업로드를 담당했습니다.\n\n[담당 업무]\n· 게시물별 SNS 캡션 작성\n· 배우의 활동 및 작품 관련 콘텐츠 문구 기획\n· 공식 인스타그램 게시물 업로드\n\n[기여도] 개인 기여도 60%",
       link: { label: "인스타그램 계정 보기", url: "https://www.instagram.com/baiksunghyun_official/" },
+      image: "./images/baek-1.jpg",
+      thumbFit: "contain",
+      media: [
+        { type: "image", src: "./images/baek-1.jpg" },
+        { type: "image", src: "./images/baek-2.jpg" },
+      ],
     },
     {
       categories: ["기획", "영상 제작"],
