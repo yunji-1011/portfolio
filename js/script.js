@@ -184,7 +184,7 @@ const CONFIG = {
       company: "MUMW",
       format: "영상",
       desc: "MUMW 소속 배우 남규희의 \n[JPN] 규희로그 in JAPAN | ギュヒの日本Vlog 🇯🇵 \n콘텐츠 기획, 촬영, 영상 편집, 썸네일 제작을 하였습니다.",
-      tools: ["Premiere Pro"],
+      tools: ["Premiere Pro", "Photoshop"],
       image: "https://i.ytimg.com/vi/tYjBUARKpJw/hqdefault.jpg",
       media: [{ type: "youtube", id: "tYjBUARKpJw" }],
     },
@@ -194,6 +194,7 @@ const CONFIG = {
       company: "MUMW",
       format: "숏폼",
       tools: ["Instagram"],
+      summary: "배우 남규희의 일본 팬들과의 접점을 확대하기 위해 일본 공식 인스타그램 계정 개설을 기획하고, 계정 운영 및 콘텐츠 업로드를 담당했습니다.",
       desc: "배우 남규희의 일본 팬들과의 접점을 확대하기 위해 일본 공식 인스타그램 계정 개설을 기획하고, 계정 운영 및 콘텐츠 업로드를 담당했습니다.\n\n[담당 업무]\n· 일본 공식 인스타그램 계정 개설 기획 및 초기 운영 방향 설정\n· 게시물 콘텐츠 구성 및 일본 팬 대상 캡션 작성\n· 게시물 이미지 및 콘텐츠 셀렉\n· 배우와 직접 소통하며 업로드 희망 콘텐츠 수급\n· 콘텐츠 일정 조율 및 게시물 업로드\n\n[기여도] 개인 기여도 80%",
       link: { label: "인스타그램 계정 보기", url: "https://www.instagram.com/kyuhee_jp/" },
       image: "./images/kyuhee-jp-1.jpg",
@@ -202,6 +203,15 @@ const CONFIG = {
         { type: "image", src: "./images/kyuhee-jp-1.jpg" },
         { type: "image", src: "./images/kyuhee-jp-2.jpg" },
       ],
+    },
+    {
+      categories: ["SNS 마케팅"],
+      title: "배우 백성현 공식 인스타그램 운영 (2026)",
+      format: "숏폼",
+      tools: ["Instagram"],
+      summary: "배우 백성현의 공식 인스타그램 채널 운영에 참여하여 게시물 캡션 작성 및 콘텐츠 업로드를 담당했습니다.",
+      desc: "배우 백성현의 공식 인스타그램 채널 운영에 참여하여 게시물 캡션 작성 및 콘텐츠 업로드를 담당했습니다.\n\n[담당 업무]\n· 게시물별 SNS 캡션 작성\n· 배우의 활동 및 작품 관련 콘텐츠 문구 기획\n· 공식 인스타그램 게시물 업로드\n\n[기여도] 개인 기여도 60%",
+      link: { label: "인스타그램 계정 보기", url: "https://www.instagram.com/baiksunghyun_official/" },
     },
     {
       categories: ["기획", "영상 제작"],
@@ -780,7 +790,7 @@ function renderContent() {
             ${(p.categories || []).map((c) => `<span class="p-tag">${escapeHtml(c)}</span>`).join("")}
           </div>
           <h3 class="p-title">${escapeHtml(p.title)}</h3>
-          <p class="p-desc">${escapeHtml(p.desc).replace(/\n/g, "<br>")}</p>
+          <p class="p-desc">${escapeHtml(p.summary || p.desc).replace(/\n/g, "<br>")}</p>
           ${
             p.tools && p.tools.length
               ? `<div class="p-tools">${p.tools.map((t) => `<span class="p-tool-tag">${escapeHtml(t)}</span>`).join("")}</div>`
