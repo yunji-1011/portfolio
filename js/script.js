@@ -179,6 +179,16 @@ const CONFIG = {
   // image: 이미지 경로 (없으면 자동으로 플레이스홀더가 표시됩니다)
   portfolio: [
     {
+      categories: ["기획", "촬영", "영상 제작"],
+      title: "남규희 일본 브이로그 (2026)",
+      company: "MUMW",
+      format: "영상",
+      desc: "MUMW 소속 배우 남규희의 \n[JPN] 규희로그 in JAPAN | ギュヒの日本Vlog 🇯🇵 \n콘텐츠 기획, 촬영, 영상 편집, 썸네일 제작을 하였습니다.",
+      tools: ["Premiere Pro"],
+      image: "https://i.ytimg.com/vi/tYjBUARKpJw/hqdefault.jpg",
+      media: [{ type: "youtube", id: "tYjBUARKpJw" }],
+    },
+    {
       categories: ["기획", "SNS 마케팅"],
       title: "남규희 일본 공식 인스타그램 운영 (2026)",
       company: "MUMW",
