@@ -186,6 +186,11 @@ const CONFIG = {
       tools: ["Instagram"],
       desc: "배우 남규희의 일본 팬들과의 접점을 확대하기 위해 일본 공식 인스타그램 계정 개설을 기획하고, 계정 운영 및 콘텐츠 업로드를 담당했습니다.\n\n[담당 업무]\n· 일본 공식 인스타그램 계정 개설 기획 및 초기 운영 방향 설정\n· 게시물 콘텐츠 구성 및 일본 팬 대상 캡션 작성\n· 게시물 이미지 및 콘텐츠 셀렉\n· 배우와 직접 소통하며 업로드 희망 콘텐츠 수급\n· 콘텐츠 일정 조율 및 게시물 업로드\n\n[기여도] 개인 기여도 80%",
       link: { label: "인스타그램 계정 보기", url: "https://www.instagram.com/kyuhee_jp/" },
+      image: "./images/kyuhee-jp-1.jpg",
+      media: [
+        { type: "image", src: "./images/kyuhee-jp-1.jpg" },
+        { type: "image", src: "./images/kyuhee-jp-2.jpg" },
+      ],
     },
     {
       categories: ["기획", "영상 제작"],
