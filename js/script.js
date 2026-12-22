@@ -143,20 +143,20 @@ const CONFIG = {
   // kicker/headline/caption: 카드 안의 영문 문구, tone: 카드 색(lime | salmon | peri), deco: 장식 그림(circles | strokes | sheets)
   skills: [
     {
-      title: "영상 편집", // 카드 아래 굵은 제목 / 필터 문구
+      title: "영상 제작", // 카드 아래 굵은 제목 / 필터 문구
       sub: "유튜브 콘텐츠 기획 및 영상 편집", // 카드 아래 작은 글씨
       kicker: "", // 번호(01) 옆에 붙는 작은 문구 (비워두면 번호만 표시)
-      headline: ["VIDEO", "EDITING"], // 카드 안의 큰 글씨 ("(" 로 시작하는 줄은 작게 표시됩니다)
+      headline: ["VIDEO", "PRODUCTION"], // 카드 안의 큰 글씨 ("(" 로 시작하는 줄은 작게 표시됩니다)
       tone: "lime",
       deco: "circles",
       // 이 카드를 누르면 보여줄 프로젝트: 프로젝트의 format 값이 아래에 있으면 나옵니다.
       matchFormat: ["영상"],
     },
     {
-      title: "콘텐츠 마케팅",
-      sub: "숏폼 기획 및 바이럴 콘텐츠 제작",
+      title: "SNS 마케팅",
+      sub: "아티스트 SNS 운영 및 숏폼·바이럴 콘텐츠 기획",
       kicker: "",
-      headline: ["CONTENT", "MARKETING", "(SHORT-FORM)"],
+      headline: ["SNS", "MARKETING"],
       tone: "salmon",
       deco: "strokes",
       matchFormat: ["숏폼"],
@@ -179,7 +179,15 @@ const CONFIG = {
   // image: 이미지 경로 (없으면 자동으로 플레이스홀더가 표시됩니다)
   portfolio: [
     {
-      categories: ["기획", "영상 편집"],
+      categories: ["기획", "SNS 마케팅"],
+      title: "남규희 일본 공식 인스타그램 운영 (2026)",
+      company: "MUMW",
+      format: "숏폼",
+      desc: "배우 남규희의 일본 팬들과의 접점을 확대하기 위해 일본 공식 인스타그램 계정 개설을 기획하고, 계정 운영 및 콘텐츠 업로드를 담당했습니다.\n\n[담당 업무]\n· 일본 공식 인스타그램 계정 개설 기획 및 초기 운영 방향 설정\n· 게시물 콘텐츠 구성 및 일본 팬 대상 캡션 작성\n· 게시물 이미지 및 콘텐츠 셀렉\n· 배우와 직접 소통하며 업로드 희망 콘텐츠 수급\n· 콘텐츠 일정 조율 및 게시물 업로드\n\n[기여도] 개인 기여도 80%\n\n[기획 의도 및 주요 성과]\n· 배우의 활동과 일상을 일본 팬들에게 전달할 수 있는 별도 공식 채널 구축\n· 배우와의 직접적인 커뮤니케이션을 통해 콘텐츠 소재 발굴 및 수급\n· 배우 본인의 취향과 의견을 반영한 콘텐츠 업로드로 자연스러운 소통 창구 마련",
+      link: { label: "인스타그램 계정 보기", url: "https://www.instagram.com/kyuhee_jp/" },
+    },
+    {
+      categories: ["기획", "영상 제작"],
       title: "여진(L∞na) Lyric Video (2026)",
       company: "MUMW",
       format: "영상",
@@ -189,7 +197,7 @@ const CONFIG = {
       media: [{ type: "youtube", id: "gUjVCZmekCk" }],
     },
     {
-      categories: ["기획", "콘텐츠 마케팅"],
+      categories: ["기획", "SNS 마케팅"],
       title: "여진(L∞na) 디지털 싱글 발매 기념 프로모션 (2026)",
       company: "MUMW",
       format: "숏폼",
@@ -201,7 +209,7 @@ const CONFIG = {
       media: [{ type: "image", src: "./images/yeojin-christmas.png" }],
     },
     {
-      categories: ["콘텐츠 마케팅"],
+      categories: ["SNS 마케팅"],
       title: "GIA 인도네시아 타깃 마케팅 (2026)",
       format: "숏폼",
       desc: "MUMW 소속 아티스트 GIA의 \n인도네시아 타깃의 광고 릴스를 기획·제작하였습니다. \n누적 조회수: 약 200만 회 / 랜딩페이지 광고 클릭: 약 7만 회",
@@ -218,7 +226,7 @@ const CONFIG = {
       ],
     },
     {
-      categories: ["콘텐츠 마케팅"],
+      categories: ["SNS 마케팅"],
       title: "유튜브 쇼츠 채널 운영 (2026)",
       format: "숏폼",
       desc: "K-팝·보컬 큐레이션 쇼츠 계정 \"얌냠\"을 운영하였습니다. \n평균 조회수: 약 3.5천회",
@@ -237,7 +245,7 @@ const CONFIG = {
       ],
     },
     {
-      categories: ["기획", "촬영", "영상 편집"],
+      categories: ["기획", "촬영", "영상 제작"],
       title: "남규희 모의고사 콘텐츠 (2026)",
       company: "MUMW",
       format: "영상",
@@ -247,7 +255,7 @@ const CONFIG = {
       media: [{ type: "youtube", id: "1ouT1c4csq4" }],
     },
     {
-      categories: ["촬영", "영상 편집"],
+      categories: ["촬영", "영상 제작"],
       title: "여진(L∞na) Special Video Behind (2026)",
       company: "MUMW",
       format: "영상",
@@ -257,7 +265,7 @@ const CONFIG = {
       media: [{ type: "youtube", id: "E0ZgJKAp0Mc" }],
     },
     {
-      categories: ["영상 편집"],
+      categories: ["영상 제작"],
       title: "여진(L∞na) 모루인형 콘텐츠 (2026)",
       company: "MUMW",
       format: "영상",
@@ -267,7 +275,7 @@ const CONFIG = {
       media: [{ type: "youtube", id: "VSkgXsXookY" }],
     },
     {
-      categories: ["영상 편집"],
+      categories: ["영상 제작"],
       title: "여진(L∞na) MV Behind (2026)",
       company: "MUMW",
       format: "영상",
@@ -277,7 +285,7 @@ const CONFIG = {
       media: [{ type: "youtube", id: "hg-MM7hkUf8" }],
     },
     {
-      categories: ["영상 편집"],
+      categories: ["영상 제작"],
       title: "김보경(NEON) MV Behind (2026)",
       company: "MUMW",
       format: "영상",
@@ -287,7 +295,7 @@ const CONFIG = {
       media: [{ type: "youtube", id: "WyiXmp5zJNA" }],
     },
       {
-      categories: ["콘텐츠 마케팅"],
+      categories: ["SNS 마케팅"],
       title: "우리의 BGM 공연 (2026)",
       company: "MUMW",
       format: "숏폼",
@@ -302,7 +310,7 @@ const CONFIG = {
       ],
     },
  {
-      categories: ["콘텐츠 마케팅"],
+      categories: ["SNS 마케팅"],
       title: "우리의 BGM 합주 (2026)",
       company: "MUMW",
       format: "숏폼",
@@ -317,7 +325,7 @@ const CONFIG = {
       ],
     },
     {
-      categories: ["콘텐츠 마케팅", "AI 활용"],
+      categories: ["SNS 마케팅", "AI 활용"],
       title: "우리의 BGM 홍보 (2026)",
       company: "MUMW",
       format: "숏폼",
@@ -332,7 +340,7 @@ const CONFIG = {
       ],
     },
     {
-      categories: ["콘텐츠 마케팅", "AI 활용"],
+      categories: ["SNS 마케팅", "AI 활용"],
       title: "브이캔디 홍보 숏폼 (2026)",
       company: "바이탈코어",
       format: "숏폼",
@@ -363,7 +371,7 @@ const CONFIG = {
       ],
     },
       {
-      categories: ["콘텐츠 마케팅"],
+      categories: ["SNS 마케팅"],
       title: "로얄캐슬 홍보 콘텐츠 (2026)",
       company: "바이탈코어",
       format: "숏폼",
