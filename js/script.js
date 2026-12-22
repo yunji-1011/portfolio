@@ -220,6 +220,23 @@ const CONFIG = {
       ],
     },
     {
+      categories: ["SNS 마케팅"],
+      title: "MUMW b.stage 게시물 운영 (2026)",
+      company: "MUMW",
+      format: "숏폼",
+      tools: ["b.stage"],
+      desc: "MUMW 공식 b.stage 채널에 소속 아티스트·배우 소식 게시물을 작성하고 업로드하였습니다.",
+      link: { label: "MUMW b.stage 보기", url: "https://mumw.bstage.in/home" },
+      image: "./images/bstage-1.jpg",
+      thumbFit: "contain",
+      media: [
+        { type: "image", src: "./images/bstage-1.jpg" },
+        { type: "image", src: "./images/bstage-2.jpg" },
+        { type: "image", src: "./images/bstage-3.jpg" },
+        { type: "image", src: "./images/bstage-4.jpg" },
+      ],
+    },
+    {
       categories: ["기획", "영상 제작"],
       title: "여진(L∞na) Lyric Video (2026)",
       company: "MUMW",
