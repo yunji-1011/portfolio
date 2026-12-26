@@ -482,7 +482,7 @@ const CONFIG = {
       company: "콘텐츠엑스",
       format: "숏폼",
       desc: "5개월 간 릴스 콘텐츠 300건 이상 제작, 평균 조회수 15만 회 이상 달성\n팔로워 14명 → 약 5,000명 성장",
-      tools: ["Premiere Pro", "Instagram", "Meta Business Suite"],
+      tools: ["Premiere Pro", "Instagram"],
       link: { label: "인스타그램 계정 보기", url: "https://www.instagram.com/k._.dpm/" },
       image: "./images/viral-ig-1.jpg",
       thumbFit: "contain",
