@@ -476,6 +476,23 @@ const CONFIG = {
         { type: "image", src: "./images/사료 인스타그램.png" },
       ],
     },
+    {
+      categories: ["SNS 마케팅"],
+      title: "바이럴 인스타그램 채널 운영 (2024)",
+      company: "콘텐츠엑스",
+      format: "숏폼",
+      desc: "5개월 간 릴스 콘텐츠 300건 이상 제작, 평균 조회수 15만 회 이상 달성\n팔로워 14명 → 약 5,000명 성장",
+      link: { label: "인스타그램 계정 보기", url: "https://www.instagram.com/k._.dpm/" },
+      image: "./images/viral-ig-1.jpg",
+      thumbFit: "contain",
+      media: [
+        { type: "image", src: "./images/viral-ig-1.jpg" },
+        { type: "image", src: "./images/viral-ig-2.jpg" },
+        { type: "image", src: "./images/viral-ig-3.jpg" },
+        { type: "image", src: "./images/viral-ig-4.jpg" },
+        { type: "image", src: "./images/viral-ig-5.jpg" },
+      ],
+    },
   ],
 
   contact: {
