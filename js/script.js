@@ -180,6 +180,15 @@ const CONFIG = {
   portfolio: [
     {
       categories: ["기획", "촬영", "영상 제작"],
+      title: "이상연 (더보이즈) PROFILE SKETCH (2026)",
+      company: "MUMW",
+      format: "영상",
+      desc: "MUMW 소속 이상연(더보이즈)의 \n상연 SANGYEON NEW PROFILE | Sketch Film 📹 \n기획, 촬영, 영상 편집, 썸네일 제작을 하였습니다.",
+      image: "https://i.ytimg.com/vi/_-aji7bAYYI/hqdefault.jpg",
+      media: [{ type: "youtube", id: "_-aji7bAYYI" }],
+    },
+    {
+      categories: ["기획", "촬영", "영상 제작"],
       title: "남규희 일본 브이로그 (2026)",
       company: "MUMW",
       format: "영상",
