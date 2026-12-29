@@ -184,6 +184,7 @@ const CONFIG = {
       company: "MUMW",
       format: "영상",
       desc: "MUMW 소속 이상연(더보이즈)의 \n상연 SANGYEON NEW PROFILE | Sketch Film 📹 \n기획, 촬영, 영상 편집, 썸네일 제작을 하였습니다.",
+      tools: ["Premiere Pro", "Photoshop"],
       image: "https://i.ytimg.com/vi/_-aji7bAYYI/hqdefault.jpg",
       media: [{ type: "youtube", id: "_-aji7bAYYI" }],
     },
